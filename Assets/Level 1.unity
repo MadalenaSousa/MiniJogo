@@ -2766,6 +2766,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 1645645351}
     m_Modifications:
+    - target: {fileID: 3441211789781376335, guid: ef3a6a7f2af16c74da6b4c885ef7883f, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 0}
     - target: {fileID: 4284564984525384856, guid: ef3a6a7f2af16c74da6b4c885ef7883f, type: 3}
       propertyPath: m_Pivot.x
       value: 0.5
