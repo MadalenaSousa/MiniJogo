@@ -9,6 +9,12 @@ public class Interactable : MonoBehaviour
 
     bool hasInteracted = false; // Whether the player has already interacted with this object
 
+    public virtual void Interact()
+    {
+        // This method is meant to be overridden by subclasses to define specific interaction behavior
+        Debug.Log("Interacting with " + transform.name);
+    }
+
     void Update()
     {
         if (isFocus && hasInteracted == false)
@@ -18,7 +24,7 @@ public class Interactable : MonoBehaviour
             if (distance <= radius)
             {
                 // The player is within the interaction radius, you can add interaction logic here
-                Debug.Log("Interacting");
+                Interact();
                 hasInteracted = true;
             }
         }
