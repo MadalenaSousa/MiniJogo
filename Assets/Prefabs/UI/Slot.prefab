@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 4284564984525384856}
   - component: {fileID: 3305659578491469494}
   - component: {fileID: 5264924531233825761}
+  - component: {fileID: 4300523213734003275}
   m_Layer: 5
   m_Name: Slot
   m_TagString: Untagged
@@ -76,6 +77,19 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
+--- !u!114 &4300523213734003275
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4540099792930305257}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: bc9af86bd6b60154c8d5b504508999c7, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: '::'
+  icon: {fileID: 3441211789781376335}
 --- !u!1 &5250570877071928711
 GameObject:
   m_ObjectHideFlags: 0

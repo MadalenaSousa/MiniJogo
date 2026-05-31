@@ -1848,7 +1848,7 @@ GameObject:
   - component: {fileID: 1196303936}
   - component: {fileID: 1196303935}
   - component: {fileID: 1196303934}
-  - component: {fileID: 1196303938}
+  - component: {fileID: 1196303939}
   m_Layer: 5
   m_Name: Canvas
   m_TagString: Untagged
@@ -1913,7 +1913,7 @@ Canvas:
   m_OverrideSorting: 0
   m_OverridePixelPerfect: 0
   m_SortingBucketNormalizedSize: 0
-  m_VertexColorAlwaysGammaSpace: 0
+  m_VertexColorAlwaysGammaSpace: 1
   m_UseReflectionProbes: 0
   m_AdditionalShaderChannelsFlag: 0
   m_UpdateRectTransformForStandalone: 0
@@ -1940,7 +1940,7 @@ RectTransform:
   m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0, y: 0}
---- !u!114 &1196303938
+--- !u!114 &1196303939
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -1949,7 +1949,7 @@ MonoBehaviour:
   m_GameObject: {fileID: 1196303933}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 03ad08e34bc28ca4d9e6e9c99d807292, type: 3}
+  m_Script: {fileID: 11500000, guid: 8ee7dfdfbd72b02458f37a475a191920, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
 --- !u!1 &1404420760
