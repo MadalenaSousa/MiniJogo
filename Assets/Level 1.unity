@@ -953,7 +953,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.03999996
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
       propertyPath: m_LocalPosition.z
@@ -994,13 +994,44 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8699984890661391438, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 318893749}
   m_SourcePrefab: {fileID: 100100000, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
 --- !u!4 &318893746 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
   m_PrefabInstance: {fileID: 318893745}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &318893747 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8699984890661391438, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+  m_PrefabInstance: {fileID: 318893745}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &318893748 stripped
+BoxCollider:
+  m_CorrespondingSourceObject: {fileID: 5583835556715018335, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+  m_PrefabInstance: {fileID: 318893745}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &318893749
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 318893747}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dea91b8100e5a1f4aa2421ad17fc2580, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BridgeStone
+  requiredColor: 1
+  raisedPosition: {fileID: 318893746}
+  riseSpeed: 2
+  startsUnderwater: 1
+  stoneCollider: {fileID: 318893748}
+  navMeshObstacle: {fileID: 0}
 --- !u!1 &341632798
 GameObject:
   m_ObjectHideFlags: 0
@@ -3127,6 +3158,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color
+      value: 3
+      objectReference: {fileID: 0}
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: color.b
       value: 0.8207547
       objectReference: {fileID: 0}
@@ -3729,6 +3764,10 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: color.g
       value: 0.8431373
       objectReference: {fileID: 0}
@@ -3793,6 +3832,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: color.b
       value: 1
@@ -3913,7 +3956,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.03999996
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
       propertyPath: m_LocalPosition.z
@@ -3954,13 +3997,44 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8699984890661391438, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1770909503}
   m_SourcePrefab: {fileID: 100100000, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
 --- !u!4 &1770909500 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
   m_PrefabInstance: {fileID: 1770909499}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1770909501 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8699984890661391438, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+  m_PrefabInstance: {fileID: 1770909499}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &1770909502 stripped
+BoxCollider:
+  m_CorrespondingSourceObject: {fileID: 5583835556715018335, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+  m_PrefabInstance: {fileID: 1770909499}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &1770909503
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1770909501}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dea91b8100e5a1f4aa2421ad17fc2580, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BridgeStone
+  requiredColor: 3
+  raisedPosition: {fileID: 1770909500}
+  riseSpeed: 2
+  startsUnderwater: 1
+  stoneCollider: {fileID: 1770909502}
+  navMeshObstacle: {fileID: 0}
 --- !u!1001 &1780793989
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -3969,6 +4043,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: color.b
       value: 0.8588236
@@ -4487,7 +4565,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 0.03999996
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4528,13 +4606,44 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8699984890661391438, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2031246891}
   m_SourcePrefab: {fileID: 100100000, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
 --- !u!4 &2031246888 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
   m_PrefabInstance: {fileID: 2031246887}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2031246889 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8699984890661391438, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+  m_PrefabInstance: {fileID: 2031246887}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &2031246890 stripped
+BoxCollider:
+  m_CorrespondingSourceObject: {fileID: 5583835556715018335, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+  m_PrefabInstance: {fileID: 2031246887}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2031246891
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2031246889}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dea91b8100e5a1f4aa2421ad17fc2580, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BridgeStone
+  requiredColor: 2
+  raisedPosition: {fileID: 2031246888}
+  riseSpeed: 2
+  startsUnderwater: 1
+  stoneCollider: {fileID: 2031246890}
+  navMeshObstacle: {fileID: 0}
 --- !u!1001 &2073289178
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4765,7 +4874,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.171
+      value: -1
       objectReference: {fileID: 0}
     - target: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
       propertyPath: m_LocalPosition.z
@@ -4806,13 +4915,44 @@ PrefabInstance:
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 8699984890661391438, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 2948815171294902730}
   m_SourcePrefab: {fileID: 100100000, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
 --- !u!4 &2948815171294902727 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 1538997522672487411, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
   m_PrefabInstance: {fileID: 2948815171294902726}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &2948815171294902728 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 8699984890661391438, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+  m_PrefabInstance: {fileID: 2948815171294902726}
+  m_PrefabAsset: {fileID: 0}
+--- !u!65 &2948815171294902729 stripped
+BoxCollider:
+  m_CorrespondingSourceObject: {fileID: 5583835556715018335, guid: a66a1cf8fa3f39e4a876da71c0f06d68, type: 3}
+  m_PrefabInstance: {fileID: 2948815171294902726}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &2948815171294902730
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2948815171294902728}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dea91b8100e5a1f4aa2421ad17fc2580, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::BridgeStone
+  requiredColor: 0
+  raisedPosition: {fileID: 2948815171294902727}
+  riseSpeed: 2
+  startsUnderwater: 1
+  stoneCollider: {fileID: 2948815171294902729}
+  navMeshObstacle: {fileID: 0}
 --- !u!1001 &3419299779407714696
 PrefabInstance:
   m_ObjectHideFlags: 0
