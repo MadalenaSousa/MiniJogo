@@ -37,6 +37,8 @@ public class BridgeStone : MonoBehaviour
             isRaised = true;
             SetWalkable(true);
         }
+
+        Debug.Log("Raised Y Position: " + raisedPosition.position.y + "Current Y Position: " + transform.position.y);
     }
 
     private void OnEnable()
@@ -64,6 +66,7 @@ public class BridgeStone : MonoBehaviour
             isRising = false;
             isRaised = true;
             SetWalkable(true);
+            Debug.Log("Raised Y Position: " + raisedPosition.position.y + "Current Y Position: " + transform.position.y);
         }
     }
 
