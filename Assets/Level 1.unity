@@ -2996,6 +2996,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.b
+      value: 0.8207547
+      objectReference: {fileID: 0}
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.g
+      value: 0.6635946
+      objectReference: {fileID: 0}
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.r
+      value: 0.4219918
+      objectReference: {fileID: 0}
     - target: {fileID: 4155595611025459267, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: m_Name
       value: Interactable Item (1)
@@ -3571,6 +3583,14 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.g
+      value: 0.8431373
+      objectReference: {fileID: 0}
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4155595611025459267, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: m_Name
       value: Interactable Item (2)
@@ -3628,6 +3648,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4155595611025459267, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: m_Name
       value: Interactable Item (3)
@@ -4651,6 +4683,18 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.b
+      value: 0.7960785
+      objectReference: {fileID: 0}
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.g
+      value: 0.7529413
+      objectReference: {fileID: 0}
+    - target: {fileID: 4106879447832909588, guid: b47ceb648875e4345855805b956a2559, type: 3}
+      propertyPath: color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 4155595611025459267, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: m_Name
       value: Interactable Item

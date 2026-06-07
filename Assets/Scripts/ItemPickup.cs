@@ -3,6 +3,7 @@ using UnityEngine;
 public class ItemPickup : Interactable
 {
     public Item item; // The item that this pickup represents
+    public Color color = Color.green;
     public override void Interact()
     {
         base.Interact();
