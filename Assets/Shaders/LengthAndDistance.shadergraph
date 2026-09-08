@@ -881,7 +881,7 @@
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "4a45ede8a46546549500ff2f103871d9",
-    "m_Title": "Explicação Parte 1",
+    "m_Title": "Explicação - Parte 1",
     "m_Content": "Pego na position do objeto, que é 0.0.0 e no coseno (ou seno) do tempo, muitiplico por 0.1 só para desacelarar. Depois, faço a distancia entre o Y do position e -0.5, isto porque, se o meio do quadrado é 0.0.0, então o fundo do quadrado é -0.5, ou seja, dá -me a distancia entre os valores Y do quadrado até ao fundo do quadrado, daí o facto de ele ficar gradiente quando conecto à Base color. ",
     "m_TextSize": 0,
     "m_Theme": 0,
@@ -935,7 +935,7 @@
     "m_SGVersion": 0,
     "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
     "m_ObjectId": "506e8dfa33d94675af94089a6c3d5ab1",
-    "m_Title": "Parte 2",
+    "m_Title": "Explicação - Parte 2",
     "m_Content": "Depois, multiplico a distancia de cada Y ao fundo, pela velocidade e adiciono isso ao X para ele abanar na horizontal (ou seja, como é coseno, vai adicionando valores diferentes ao longo do tempo), combino isso tudo num float3 para ser um vector3 e conecto ao movimento dos vertices do objeto.",
     "m_TextSize": 0,
     "m_Theme": 0,
@@ -943,7 +943,7 @@
         "serializedVersion": "2",
         "x": -694.0,
         "y": 526.0,
-        "width": 199.0,
+        "width": 210.0,
         "height": 173.0
     },
     "m_Group": {
