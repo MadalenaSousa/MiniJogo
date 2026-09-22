@@ -112,7 +112,11 @@
         }
     ],
     "m_GroupDatas": [],
-    "m_StickyNoteDatas": [],
+    "m_StickyNoteDatas": [
+        {
+            "m_Id": "4e1eae8869914fd99d8d01d7cb07da9c"
+        }
+    ],
     "m_Edges": [
         {
             "m_OutputSlot": {
@@ -1927,6 +1931,26 @@
     "m_DefaultValue": 0.0,
     "m_Labels": [],
     "m_LiteralMode": false
+}
+
+{
+    "m_SGVersion": 0,
+    "m_Type": "UnityEditor.ShaderGraph.StickyNoteData",
+    "m_ObjectId": "4e1eae8869914fd99d8d01d7cb07da9c",
+    "m_Title": "",
+    "m_Content": "Versão incorreta acima e versão correta abaixo",
+    "m_TextSize": 0,
+    "m_Theme": 0,
+    "m_Position": {
+        "serializedVersion": "2",
+        "x": -880.22900390625,
+        "y": 207.1127166748047,
+        "width": 200.0,
+        "height": 160.0
+    },
+    "m_Group": {
+        "m_Id": ""
+    }
 }
 
 {
