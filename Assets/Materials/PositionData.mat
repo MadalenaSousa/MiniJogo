@@ -77,6 +77,10 @@ Material:
         m_Texture: {fileID: 0}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_00db1c86a9be440996d637ba0ed45496_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 0fb7fbae1f20ddb4b8e009958a6afbce, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     - _SampleTexture2D_889c07af1fbd4c0f8f0c6bddf8b26da4_Texture_1_Texture2D:
         m_Texture: {fileID: 2800000, guid: 0a24c2f0d5d53414ca05a1cc6b59d40c, type: 3}
         m_Scale: {x: 1, y: 1}
