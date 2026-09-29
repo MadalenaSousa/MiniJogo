@@ -613,6 +613,20 @@
             },
             "m_InputSlot": {
                 "m_Node": {
+                    "m_Id": "2ddb16b8e392451095d6d88e5a51ee62"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "a6d1c474aea94b708b68f12e4eb54e81"
+                },
+                "m_SlotId": 2
+            },
+            "m_InputSlot": {
+                "m_Node": {
                     "m_Id": "bbe02e62385843ec9349655264970417"
                 },
                 "m_SlotId": 0
@@ -2859,7 +2873,7 @@
     "m_Title": "Phong",
     "m_Position": {
         "x": -1691.9998779296875,
-        "y": -1675.0
+        "y": -1674.9998779296875
     }
 }
 
@@ -5819,7 +5833,7 @@
     "m_Title": "Blinn",
     "m_Position": {
         "x": -1665.0,
-        "y": -796.0
+        "y": -795.9999389648438
     }
 }
 
