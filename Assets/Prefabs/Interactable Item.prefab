@@ -68,7 +68,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 10303, guid: 0000000000000000f000000000000000, type: 0}
+  - {fileID: 2100000, guid: ff9e8375a497c7b4f826d0e88ef913e3, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -129,3 +129,4 @@ MonoBehaviour:
   m_EditorClassIdentifier: '::'
   radius: 10
   item: {fileID: 11400000, guid: 87b41801a3b363a46b9d077106e3e0bc, type: 2}
+  color: 0
