@@ -87,7 +87,15 @@ Material:
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SampleTexture2DLOD_b75cfb9b7f0d4c148356fc2c70f7fe21_Texture_1_Texture2D:
-        m_Texture: {fileID: 2800000, guid: b47645ec735cee74b8dc287ec132889b, type: 3}
+        m_Texture: {fileID: 2800000, guid: 467f487e3082cc245bc69dde3ea4a282, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_8b26ecb99af1481bb2a807a42c2bd180_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 933672a7915bd0f4c9fb6382e5473354, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SampleTexture2D_8bb4b20a1acb4b338c4257989924ee73_Texture_1_Texture2D:
+        m_Texture: {fileID: 2800000, guid: 5ec9ad8d1ad825240a1b8057fb103df6, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
     - _SpecGlossMap:
