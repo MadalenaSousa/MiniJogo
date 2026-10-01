@@ -1062,20 +1062,6 @@
         {
             "m_OutputSlot": {
                 "m_Node": {
-                    "m_Id": "9c7bce4d529d4448b61db96d7cf26259"
-                },
-                "m_SlotId": 0
-            },
-            "m_InputSlot": {
-                "m_Node": {
-                    "m_Id": "6da015c40aca4e84a03fbd9048d5b541"
-                },
-                "m_SlotId": 0
-            }
-        },
-        {
-            "m_OutputSlot": {
-                "m_Node": {
                     "m_Id": "9ff49dffde904936a4e404478e26f630"
                 },
                 "m_SlotId": 6
@@ -1351,6 +1337,20 @@
                     "m_Id": "e41c5a2409214da4917c1369184be5fc"
                 },
                 "m_SlotId": 1
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "ed916138218a4427895728552e9a2f79"
+                },
+                "m_SlotId": 1
+            },
+            "m_InputSlot": {
+                "m_Node": {
+                    "m_Id": "6da015c40aca4e84a03fbd9048d5b541"
+                },
+                "m_SlotId": 0
             }
         },
         {
@@ -1788,7 +1788,7 @@
     "m_Hidden": false,
     "m_PerRendererData": false,
     "m_customAttributes": [],
-    "m_Value": 1.0,
+    "m_Value": 6.0,
     "m_FloatType": 0,
     "m_LiteralFloatMode": false,
     "m_RangeValues": {
