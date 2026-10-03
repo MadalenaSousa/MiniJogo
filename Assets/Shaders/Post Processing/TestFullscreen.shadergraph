@@ -1918,6 +1918,20 @@
             },
             "m_InputSlot": {
                 "m_Node": {
+                    "m_Id": "9d3b51afc4cf450aa1990678c8a9ab8a"
+                },
+                "m_SlotId": 0
+            }
+        },
+        {
+            "m_OutputSlot": {
+                "m_Node": {
+                    "m_Id": "b0e7dc8257ff44f7bab91e04382f89e3"
+                },
+                "m_SlotId": 2
+            },
+            "m_InputSlot": {
+                "m_Node": {
                     "m_Id": "a0870b9a22cc4a1abff299ac7ed72900"
                 },
                 "m_SlotId": 1
@@ -7914,7 +7928,7 @@
     "m_Title": "Square Mask",
     "m_Position": {
         "x": -6397.0,
-        "y": 3825.999755859375
+        "y": 3826.0
     }
 }
 
@@ -10048,8 +10062,8 @@
     "m_ObjectId": "782aa3f61fd8413c9e50f1045aa5505e",
     "m_Title": "Blur & Sharpen",
     "m_Position": {
-        "x": -4209.00048828125,
-        "y": 2058.000244140625
+        "x": -4209.0,
+        "y": 2058.0
     }
 }
 
@@ -14589,7 +14603,7 @@
     "m_Title": "Rounded Edges Square Mas",
     "m_Position": {
         "x": -6408.0,
-        "y": 4378.99951171875
+        "y": 4379.0
     }
 }
 
@@ -16758,7 +16772,7 @@
     "m_Title": "Depth Fog",
     "m_Position": {
         "x": -2463.0,
-        "y": 3415.999755859375
+        "y": 3416.0
     }
 }
 
