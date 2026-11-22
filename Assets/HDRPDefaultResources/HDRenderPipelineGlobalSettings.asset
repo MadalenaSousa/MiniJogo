@@ -9,9 +9,15 @@ MonoBehaviour:
   m_GameObject: {fileID: 0}
   m_Enabled: 1
   m_EditorHideFlags: 0
+<<<<<<< Updated upstream
   m_Script: {fileID: 11500000, guid: 781cc897cf8675041a751163b51f97dd, type: 3}
   m_Name: HDRenderPipelineGlobalSettings
   m_EditorClassIdentifier: Unity.RenderPipelines.HighDefinition.Runtime::UnityEngine.Rendering.HighDefinition.HDRenderPipelineGlobalSettings
+=======
+  m_Script: {fileID: 0}
+  m_Name: HDRenderPipelineGlobalSettings
+  m_EditorClassIdentifier: Unity.RenderPipelines.HighDefinition.Runtime:UnityEngine.Rendering.HighDefinition:HDRenderPipelineGlobalSettings
+>>>>>>> Stashed changes
   m_CustomPostProcessOrdersSettings:
     m_Version: 0
     m_BeforeTransparentCustomPostProcesses:
@@ -158,6 +164,7 @@ MonoBehaviour:
   m_Settings:
     m_SettingsList:
       m_List:
+<<<<<<< Updated upstream
       - rid: 4076331172021665987
       - rid: 4076331172021665988
       - rid: 4076331172021665989
@@ -197,6 +204,47 @@ MonoBehaviour:
       - rid: 4076331172021666023
       - rid: 4076331172021666024
       - rid: 4076331172021666025
+=======
+      - rid: 4089212900448141312
+      - rid: 4089212900448141313
+      - rid: 4089212900448141314
+      - rid: 4089212900448141315
+      - rid: 4089212900448141316
+      - rid: 4089212900448141317
+      - rid: 4089212900448141318
+      - rid: 4089212900448141319
+      - rid: 4089212900448141320
+      - rid: 4089212900448141321
+      - rid: 4089212900448141322
+      - rid: 4089212900448141323
+      - rid: 4089212900448141324
+      - rid: 4089212900448141325
+      - rid: 4089212900448141326
+      - rid: 4089212900448141327
+      - rid: 4089212900448141328
+      - rid: 4089212900448141329
+      - rid: 4089212900448141330
+      - rid: 4089212900448141331
+      - rid: 4089212900448141332
+      - rid: 4089212900448141333
+      - rid: 4089212900448141334
+      - rid: 4089212900448141335
+      - rid: 4089212900448141336
+      - rid: 4089212900448141337
+      - rid: 4089212900448141338
+      - rid: 4089212900448141339
+      - rid: 4089212900448141340
+      - rid: 4089212900448141341
+      - rid: 4089212900448141342
+      - rid: 4089212900448141343
+      - rid: 4089212900448141344
+      - rid: 4089212900448141345
+      - rid: 4089212900448141346
+      - rid: 4089212900448141347
+      - rid: 4089212900448141348
+      - rid: 4089212900448141349
+      - rid: 4089212900448141350
+>>>>>>> Stashed changes
     m_RuntimeSettings:
       m_List: []
   renderingLayerNames:
@@ -227,7 +275,11 @@ MonoBehaviour:
   references:
     version: 2
     RefIds:
+<<<<<<< Updated upstream
     - rid: 4076331172021665987
+=======
+    - rid: 4089212900448141312
+>>>>>>> Stashed changes
       type: {class: RayTracingRenderPipelineResources, ns: UnityEngine.Rendering.UnifiedRayTracing, asm: Unity.UnifiedRayTracing.Runtime}
       data:
         m_Version: 1
@@ -240,7 +292,11 @@ MonoBehaviour:
         m_BuildHlbvh: {fileID: 7200000, guid: 2d70cd6be91bd7843a39a54b51c15b13, type: 3}
         m_RestructureBvh: {fileID: 7200000, guid: 56641cb88dcb31a4398a4997ef7a7a8c, type: 3}
         m_Scatter: {fileID: 7200000, guid: a2eaeefdac4637a44b734e85b7be9186, type: 3}
+<<<<<<< Updated upstream
     - rid: 4076331172021665988
+=======
+    - rid: 4089212900448141313
+>>>>>>> Stashed changes
       type: {class: RenderingPathFrameSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 0
@@ -292,6 +348,7 @@ MonoBehaviour:
           sssCustomDownsampleSteps: 0
           msaaMode: 1
           materialQuality: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021665989
       type: {class: HDRenderPipelineRuntimeAssets, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
@@ -416,15 +473,136 @@ MonoBehaviour:
       data:
         m_ColorCheckerMaterial: {fileID: 2100000, guid: 7a1044256d39dba4aa777255550527bf, type: 2}
     - rid: 4076331172021665994
+=======
+    - rid: 4089212900448141314
+      type: {class: HDRenderPipelineRuntimeAssets, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_DefaultDiffusionProfile: {fileID: 0}
+        m_ComputeMaterialLibrary: {fileID: 0}
+        m_EmissiveCylinderMesh: {fileID: 0}
+        m_EmissiveQuadMesh: {fileID: 0}
+        m_SphereMesh: {fileID: 0}
+    - rid: 4089212900448141315
+      type: {class: HDRenderPipelineRuntimeMaterials, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_PBRSkyMaterial: {fileID: 0}
+        m_AreaLightMaterial: {fileID: 0}
+        m_AreaLightCookieMaterial: {fileID: 0}
+    - rid: 4089212900448141316
+      type: {class: HDRPDefaultVolumeProfileSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_Version: 0
+        m_VolumeProfile: {fileID: 0}
+    - rid: 4089212900448141317
+      type: {class: HDRenderPipelineRuntimeTextures, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_DebugFontTex: {fileID: 0}
+        m_ColorGradient: {fileID: 0}
+        m_MatcapTex: {fileID: 0}
+        m_BlueNoise16LTex:
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        m_BlueNoise16RGBTex:
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        - {fileID: 0}
+        m_OwenScrambledRGBATex: {fileID: 0}
+        m_OwenScrambled256Tex: {fileID: 0}
+        m_ScramblingTex: {fileID: 0}
+        m_RankingTile1SPP: {fileID: 0}
+        m_ScramblingTile1SPP: {fileID: 0}
+        m_RankingTile8SPP: {fileID: 0}
+        m_ScramblingTile8SPP: {fileID: 0}
+        m_RankingTile256SPP: {fileID: 0}
+        m_ScramblingTile256SPP: {fileID: 0}
+        m_EyeCausticLUT: {fileID: 0}
+        m_HairAttenuationLUT: {fileID: 0}
+        m_HairAzimuthalScatteringLUT: {fileID: 0}
+        m_HairLongitudinalScatteringLUT: {fileID: 0}
+        m_FilmGrainTex: []
+        m_SMAASearchTex: {fileID: 0}
+        m_SMAAAreaTex: {fileID: 0}
+        m_DefaultHDRISky: {fileID: 0}
+        m_DefaultCloudMap: {fileID: 0}
+    - rid: 4089212900448141318
+      type: {class: ColorCheckerResources, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_ColorCheckerMaterial: {fileID: 0}
+    - rid: 4089212900448141319
+>>>>>>> Stashed changes
       type: {class: SpecularFadeSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 0
         m_SpecularFade: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021665995
+=======
+    - rid: 4089212900448141320
+>>>>>>> Stashed changes
       type: {class: LensSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 0
         m_LensAttenuationMode: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021665996
       type: {class: HDRenderPipelineRuntimeShaders, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
@@ -610,6 +788,193 @@ MonoBehaviour:
         m_ChromaKeyingPS: {fileID: 4800000, guid: 49feb6b111e82ec4eb6d3d08e4b6903e, type: 3}
         m_CustomClearPS: {fileID: 4800000, guid: 9cef3686fa32c8840947ed99b561195c, type: 3}
     - rid: 4076331172021665997
+=======
+    - rid: 4089212900448141321
+      type: {class: HDRenderPipelineRuntimeShaders, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_DefaultShader: {fileID: 0}
+        m_CameraMotionVectorsPS: {fileID: 0}
+        m_ColorPyramidPS: {fileID: 0}
+        m_ColorPyramidCS: {fileID: 0}
+        m_DepthPyramidCS: {fileID: 0}
+        m_MaxZCS: {fileID: 0}
+        m_ApplyDistortionPS: {fileID: 0}
+        m_CustomPassUtils: {fileID: 0}
+        m_CustomPassRenderersUtils: {fileID: 0}
+        m_ClearStencilBufferPS: {fileID: 0}
+        m_CopyStencilBufferPS: {fileID: 0}
+        m_CopyDepthBufferPS: {fileID: 0}
+        m_BlitPS: {fileID: 0}
+        m_BlitColorAndDepthPS: {fileID: 0}
+        m_DownsampleDepthPS: {fileID: 0}
+        m_UpsampleTransparentPS: {fileID: 0}
+        m_ResolveStencilCS: {fileID: 0}
+        m_DebugDisplayLatlongPS: {fileID: 0}
+        m_DebugViewMaterialGBufferPS: {fileID: 0}
+        m_DebugViewTilesPS: {fileID: 0}
+        m_DebugFullScreenPS: {fileID: 0}
+        m_DebugColorPickerPS: {fileID: 0}
+        m_DebugExposurePS: {fileID: 0}
+        m_DebugHDRPS: {fileID: 0}
+        m_DebugLightVolumePS: {fileID: 0}
+        m_DebugLightVolumeCS: {fileID: 0}
+        m_DebugBlitQuad: {fileID: 0}
+        m_DebugViewVirtualTexturingBlit: {fileID: 0}
+        m_MaterialError: {fileID: 0}
+        m_MaterialLoading: {fileID: 0}
+        m_ClearDebugBufferCS: {fileID: 0}
+        m_DebugWaveformPS: {fileID: 0}
+        m_DebugWaveformCS: {fileID: 0}
+        m_DebugVectorscopePS: {fileID: 0}
+        m_DebugVectorscopeCS: {fileID: 0}
+        m_DebugImageHistogramCS: {fileID: 0}
+        m_DebugHDRxyMappingCS: {fileID: 0}
+        m_ProbeVolumeSamplingDebugComputeShader: {fileID: 0}
+        m_PlanarReflectionFilteringCS: {fileID: 0}
+        m_ScreenSpaceGlobalIlluminationCS: {fileID: 0}
+        m_ScreenSpaceReflectionsCS: {fileID: 0}
+        m_ClearDispatchIndirectCS: {fileID: 0}
+        m_ClearLightListsCS: {fileID: 0}
+        m_BuildDispatchIndirectCS: {fileID: 0}
+        m_BuildScreenAABBCS: {fileID: 0}
+        m_BuildPerTileLightListCS: {fileID: 0}
+        m_BuildPerBigTileLightListCS: {fileID: 0}
+        m_BuildPerVoxelLightListCS: {fileID: 0}
+        m_LightListClusterClearAtomicIndexCS: {fileID: 0}
+        m_BuildMaterialFlagsCS: {fileID: 0}
+        m_DeferredCS: {fileID: 0}
+        m_VolumeVoxelizationCS: {fileID: 0}
+        m_VolumetricLightingCS: {fileID: 0}
+        m_VolumetricLightingFilteringCS: {fileID: 0}
+        m_DefaultFogVolumeShader: {fileID: 0}
+        m_ScreenSpaceMultipleScatteringCS: {fileID: 0}
+        m_SubsurfaceScatteringCS: {fileID: 0}
+        m_SubsurfaceScatteringDownsampleCS: {fileID: 0}
+        m_CombineLightingPS: {fileID: 0}
+        m_BlitCubemapPS: {fileID: 0}
+        m_OpaqueAtmosphericScatteringPS: {fileID: 0}
+        m_HdriSkyPS: {fileID: 0}
+        m_IntegrateHdriSkyPS: {fileID: 0}
+        m_SkyboxCubemapPS: {fileID: 0}
+        m_GradientSkyPS: {fileID: 0}
+        m_AmbientProbeConvolutionCS: {fileID: 0}
+        m_GroundIrradiancePrecomputationCS: {fileID: 0}
+        m_InScatteredRadiancePrecomputationCS: {fileID: 0}
+        m_PhysicallyBasedSkyPS: {fileID: 0}
+        m_CloudLayerPS: {fileID: 0}
+        m_BakeCloudTextureCS: {fileID: 0}
+        m_BakeCloudShadowsCS: {fileID: 0}
+        m_SkyLUTGenerator: {fileID: 0}
+        m_LineStagePrepareCS: {fileID: 0}
+        m_LineStageSetupSegmentCS: {fileID: 0}
+        m_LineStageShadingSetupCS: {fileID: 0}
+        m_LineStageRasterBinCS: {fileID: 0}
+        m_LineStageWorkQueueCS: {fileID: 0}
+        m_LineStageRasterFineCS: {fileID: 0}
+        m_LineCompositePS: {fileID: 0}
+        m_PreIntegratedFGD_GGXDisneyDiffusePS: {fileID: 0}
+        m_PreIntegratedFGD_CharlieFabricLambertPS: {fileID: 0}
+        m_PreIntegratedFGD_WardPS: {fileID: 0}
+        m_PreIntegratedFGD_CookTorrancePS: {fileID: 0}
+        m_PreIntegratedFGD_MarschnerPS: {fileID: 0}
+        m_PreIntegratedFiberScatteringCS: {fileID: 0}
+        m_VolumetricMaterialCS: {fileID: 0}
+        m_EyeMaterialCS: {fileID: 0}
+        m_FilterAreaLightCookiesPS: {fileID: 0}
+        m_BuildProbabilityTablesCS: {fileID: 0}
+        m_ComputeGgxIblSampleDataCS: {fileID: 0}
+        m_GGXConvolvePS: {fileID: 0}
+        m_CharlieConvolvePS: {fileID: 0}
+        m_GpuPrefixSumCS: {fileID: 0}
+        m_GpuSortCS: {fileID: 0}
+        m_BilateralUpsampleCS: {fileID: 0}
+        m_TemporalFilterCS: {fileID: 0}
+        m_DiffuseDenoiserCS: {fileID: 0}
+        m_FurnaceTestCS: {fileID: 0}
+        m_ObjectIDPS: {fileID: 0}
+        m_ComputeThicknessPS: {fileID: 0}
+        m_CopyChannelCS: {fileID: 0}
+        m_ClearBuffer2D: {fileID: 0}
+        m_EncodeBC6HCS: {fileID: 0}
+        m_CubeToPanoPS: {fileID: 0}
+        m_BlitCubeTextureFacePS: {fileID: 0}
+        m_ClearUIntTextureCS: {fileID: 0}
+        m_Texture3DAtlasCS: {fileID: 0}
+        m_XrMirrorViewPS: {fileID: 0}
+        m_XrOcclusionMeshPS: {fileID: 0}
+        m_ContactShadowCS: {fileID: 0}
+        m_ScreenSpaceShadowPS: {fileID: 0}
+        m_ShadowClearPS: {fileID: 0}
+        m_EvsmBlurCS: {fileID: 0}
+        m_DebugHDShadowMapPS: {fileID: 0}
+        m_DebugLocalVolumetricFogAtlasPS: {fileID: 0}
+        m_MomentShadowsCS: {fileID: 0}
+        m_ShadowBlitPS: {fileID: 0}
+        m_DecalNormalBufferPS: {fileID: 0}
+        m_GTAOCS: {fileID: 0}
+        m_GTAOSpatialDenoiseCS: {fileID: 0}
+        m_GTAOTemporalDenoiseCS: {fileID: 0}
+        m_GTAOCopyHistoryCS: {fileID: 0}
+        m_GTAOBlurAndUpsample: {fileID: 0}
+        m_CopyAlphaCS: {fileID: 0}
+        m_NanKillerCS: {fileID: 0}
+        m_ExposureCS: {fileID: 0}
+        m_HistogramExposureCS: {fileID: 0}
+        m_ApplyExposureCS: {fileID: 0}
+        m_UberPostCS: {fileID: 0}
+        m_LutBuilder3DCS: {fileID: 0}
+        m_DepthOfFieldKernelCS: {fileID: 0}
+        m_DepthOfFieldCoCCS: {fileID: 0}
+        m_DepthOfFieldCoCReprojectCS: {fileID: 0}
+        m_DepthOfFieldDilateCS: {fileID: 0}
+        m_DepthOfFieldMipCS: {fileID: 0}
+        m_DepthOfFieldMipSafeCS: {fileID: 0}
+        m_DepthOfFieldPrefilterCS: {fileID: 0}
+        m_DepthOfFieldTileMaxCS: {fileID: 0}
+        m_DepthOfFieldGatherCS: {fileID: 0}
+        m_DepthOfFieldCombineCS: {fileID: 0}
+        m_DepthOfFieldPreCombineFarCS: {fileID: 0}
+        m_DepthOfFieldClearIndirectArgsCS: {fileID: 0}
+        m_PaniniProjectionCS: {fileID: 0}
+        m_DofCircleOfConfusion: {fileID: 0}
+        m_DofGatherCS: {fileID: 0}
+        m_DofCoCMinMaxCS: {fileID: 0}
+        m_DofMinMaxDilateCS: {fileID: 0}
+        m_DofCombineCS: {fileID: 0}
+        m_DofComputeSlowTilesCS: {fileID: 0}
+        m_DofComputeApertureShapeCS: {fileID: 0}
+        m_MotionBlurMotionVecPrepCS: {fileID: 0}
+        m_MotionBlurGenTileCS: {fileID: 0}
+        m_MotionBlurMergeTileCS: {fileID: 0}
+        m_MotionBlurNeighborhoodTileCS: {fileID: 0}
+        m_MotionBlurCS: {fileID: 0}
+        m_BloomPrefilterCS: {fileID: 0}
+        m_BloomBlurCS: {fileID: 0}
+        m_BloomUpsampleCS: {fileID: 0}
+        m_DepthValuesPS: {fileID: 0}
+        m_ColorResolvePS: {fileID: 0}
+        m_ResolveMotionVecPS: {fileID: 0}
+        m_FXAACS: {fileID: 0}
+        m_FinalPassPS: {fileID: 0}
+        m_ClearBlackPS: {fileID: 0}
+        m_SMAAPS: {fileID: 0}
+        m_TemporalAntialiasingPS: {fileID: 0}
+        m_SharpeningCS: {fileID: 0}
+        m_LensFlareDataDrivenPS: {fileID: 0}
+        m_LensFlareScreenSpacePS: {fileID: 0}
+        m_LensFlareMergeOcclusionCS: {fileID: 0}
+        m_DLSSBiasColorMaskPS: {fileID: 0}
+        m_CompositeUIAndOETFApplyPS: {fileID: 0}
+        m_ContrastAdaptiveSharpenCS: {fileID: 0}
+        m_EdgeAdaptiveSpatialUpsamplingCS: {fileID: 0}
+        m_VTFeedbackDownsample: {fileID: 0}
+        m_AccumulationCS: {fileID: 0}
+        m_BlitAndExposeCS: {fileID: 0}
+        m_AlphaInjectionPS: {fileID: 0}
+        m_ChromaKeyingPS: {fileID: 0}
+        m_CustomClearPS: {fileID: 0}
+    - rid: 4089212900448141322
+>>>>>>> Stashed changes
       type: {class: CustomPostProcessOrdersSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 0
@@ -628,16 +993,25 @@ MonoBehaviour:
         m_AfterPostProcessCustomPostProcesses:
           m_InjectionPoint: 2
           m_CustomPostProcessTypesAsString: []
+<<<<<<< Updated upstream
     - rid: 4076331172021665998
+=======
+    - rid: 4089212900448141323
+>>>>>>> Stashed changes
       type: {class: WaterSystemGlobalSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 1
         m_EnableMaskAndCurrentWaterDecals: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021665999
+=======
+    - rid: 4089212900448141324
+>>>>>>> Stashed changes
       type: {class: ColorGradingSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 0
         m_ColorGradingSpace: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021666000
       type: {class: VolumetricCloudsRuntimeResources, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
@@ -652,21 +1026,46 @@ MonoBehaviour:
         m_WorleyNoise32RGB: {fileID: 11700000, guid: ec156c314a242914dbb706f73ad78cf2, type: 3}
         m_PerlinNoise32RGB: {fileID: 11700000, guid: d1aae012f8a4f23478471851f17ff915, type: 3}
     - rid: 4076331172021666001
+=======
+    - rid: 4089212900448141325
+      type: {class: VolumetricCloudsRuntimeResources, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_VolumetricCloudsCS: {fileID: 0}
+        m_VolumetricCloudsTraceCS: {fileID: 0}
+        m_VolumetricCloudsTraceShadowsCS: {fileID: 0}
+        m_VolumetricCloudsShadowFilterCS: {fileID: 0}
+        m_VolumetricCloudMapGeneratorCS: {fileID: 0}
+        m_VolumetricCloudsCombinePS: {fileID: 0}
+        m_CloudLutRainAO: {fileID: 0}
+        m_WorleyNoise128RGBA: {fileID: 0}
+        m_WorleyNoise32RGB: {fileID: 0}
+        m_PerlinNoise32RGB: {fileID: 0}
+    - rid: 4089212900448141326
+>>>>>>> Stashed changes
       type: {class: AnalyticDerivativeSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 0
         m_AnalyticDerivativeEmulation: 0
         m_AnalyticDerivativeDebugOutput: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021666002
+=======
+    - rid: 4089212900448141327
+>>>>>>> Stashed changes
       type: {class: RenderGraphSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 0
         m_DynamicRenderPassCulling: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021666003
+=======
+    - rid: 4089212900448141328
+>>>>>>> Stashed changes
       type: {class: LookDevVolumeProfileSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 0
         m_VolumeProfile: {fileID: 0}
+<<<<<<< Updated upstream
     - rid: 4076331172021666004
       type: {class: HDRenderPipelineEditorAssets, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
@@ -676,10 +1075,20 @@ MonoBehaviour:
         - {fileID: 11400000, guid: 404820c4cf36ad944862fa59c56064f0, type: 2}
         - {fileID: 11400000, guid: 2384dbf2c1c420f45a792fbc315fbfb1, type: 2}
     - rid: 4076331172021666005
+=======
+    - rid: 4089212900448141329
+      type: {class: HDRenderPipelineEditorAssets, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_DefaultSettingsVolumeProfile: {fileID: 0}
+        m_LookDevDefaultLookDevVolumeProfile: {fileID: 0}
+        m_DefaultDiffusionProfileSettingsList: []
+    - rid: 4089212900448141330
+>>>>>>> Stashed changes
       type: {class: DiffusionProfileDefaultSettings, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
         m_Version: 0
         m_AutoRegisterDiffusionProfiles: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021666006
       type: {class: WaterSystemRuntimeResources, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
       data:
@@ -767,6 +1176,95 @@ MonoBehaviour:
       data:
         m_Version: 0
     - rid: 4076331172021666012
+=======
+    - rid: 4089212900448141331
+      type: {class: WaterSystemRuntimeResources, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_WaterMaterial: {fileID: 0}
+        m_WaterExclusionMaterial: {fileID: 0}
+        m_WaterDecalMaterial: {fileID: 0}
+        m_WaterSimulationCS: {fileID: 0}
+        m_FourierTransformCS: {fileID: 0}
+        m_WaterEvaluationCS: {fileID: 0}
+        m_WaterPS: {fileID: 0}
+        m_WaterLightingCS: {fileID: 0}
+        m_WaterLineCS: {fileID: 0}
+        m_WaterCausticsPS: {fileID: 0}
+        m_WaterDecalPS: {fileID: 0}
+        m_WaterDeformationCS: {fileID: 0}
+        m_WaterFoamCS: {fileID: 0}
+        m_WaterDecalMigrationShader: {fileID: 0}
+        m_FoamMask: {fileID: 0}
+    - rid: 4089212900448141332
+      type: {class: HDRenderPipelineEditorMaterials, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_DefaultMaterial: {fileID: 0}
+        m_DefaultParticleMaterial: {fileID: 0}
+        m_DefaultTerrainMaterial: {fileID: 0}
+        m_DefaultMirrorMat: {fileID: 0}
+        m_DefaultDecalMat: {fileID: 0}
+        m_GUITextureBlit2SRGB: {fileID: 0}
+    - rid: 4089212900448141333
+      type: {class: HDRenderPipelineEditorTextures, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_MoonAlbedo: {fileID: 0}
+    - rid: 4089212900448141334
+      type: {class: HDRPRayTracingResources, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_ReflectionRayTracingRT: {fileID: 0}
+        m_ReflectionRayTracingCS: {fileID: 0}
+        m_ReflectionBilateralFilterCS: {fileID: 0}
+        m_ShadowRayTracingRT: {fileID: 0}
+        m_ContactShadowRayTracingRT: {fileID: 0}
+        m_ShadowRayTracingCS: {fileID: 0}
+        m_ShadowFilterCS: {fileID: 0}
+        m_ForwardRayTracing: {fileID: 0}
+        m_LightClusterBuildCS: {fileID: 0}
+        m_LightClusterDebugS: {fileID: 0}
+        m_LightClusterDebugCS: {fileID: 0}
+        m_IndirectDiffuseRayTracingOffRT: {fileID: 0}
+        m_IndirectDiffuseRayTracingL1RT: {fileID: 0}
+        m_IndirectDiffuseRaytracingL2RT: {fileID: 0}
+        m_IndirectDiffuseRayTracingCS: {fileID: 0}
+        m_AoRayTracingRT: {fileID: 0}
+        m_AoRayTracingCS: {fileID: 0}
+        m_SubSurfaceRayTracingRT: {fileID: 0}
+        m_SubSurfaceRayTracingCS: {fileID: 0}
+        m_SimpleDenoiserCS: {fileID: 0}
+        m_ReflectionDenoiserCS: {fileID: 0}
+        m_DiffuseShadowDenoiserCS: {fileID: 0}
+        m_ReblurPreBlurCS: {fileID: 0}
+        m_ReblurTemporalAccumulationCS: {fileID: 0}
+        m_ReblurMipGenerationCS: {fileID: 0}
+        m_ReblurHistoryFixCS: {fileID: 0}
+        m_ReblurBlurCS: {fileID: 0}
+        m_ReblurPostBlurCS: {fileID: 0}
+        m_ReblurCopyHistoryCS: {fileID: 0}
+        m_ReblurTemporalStabilizationCS: {fileID: 0}
+        m_GBufferRayTracingRT: {fileID: 0}
+        m_DeferredRayTracingCS: {fileID: 0}
+        m_PathTracingRT: {fileID: 0}
+        m_PathTracingSkySamplingDataCS: {fileID: 0}
+        m_RayMarchingCS: {fileID: 0}
+        m_RayBinningCS: {fileID: 0}
+        m_CountTracedRaysCS: {fileID: 0}
+        m_ReflectionFilterMappingTexture: {fileID: 0}
+        m_RtasDebugRT: {fileID: 0}
+    - rid: 4089212900448141335
+      type: {class: HDRenderPipelineEditorShaders, ns: UnityEngine.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Runtime}
+      data:
+        m_GpuInlineDebugDrawerLine: {fileID: 0}
+        m_AutodeskInteractive: {fileID: 0}
+        m_AutodeskInteractiveTransparent: {fileID: 0}
+        m_AutodeskInteractiveMasked: {fileID: 0}
+        m_DefaultSpeedTree8Shader: {fileID: 0}
+        m_DefaultSpeedTree9Shader: {fileID: 0}
+    - rid: 4089212900448141336
+      type: {class: HDRenderingLayersLimitSettings, ns: UnityEditor.Rendering.HighDefinition, asm: Unity.RenderPipelines.HighDefinition.Editor}
+      data:
+        m_Version: 0
+    - rid: 4089212900448141337
+>>>>>>> Stashed changes
       type: {class: GPUResidentDrawerResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.GPUDriven.Runtime}
       data:
         m_Version: 0
@@ -779,7 +1277,11 @@ MonoBehaviour:
         m_OcclusionCullingDebugKernels: {fileID: 7200000, guid: b23e766bcf50ca4438ef186b174557df, type: 3}
         m_DebugOcclusionTestPS: {fileID: 4800000, guid: d3f0849180c2d0944bc71060693df100, type: 3}
         m_DebugOccluderPS: {fileID: 4800000, guid: b3c92426a88625841ab15ca6a7917248, type: 3}
+<<<<<<< Updated upstream
     - rid: 4076331172021666013
+=======
+    - rid: 4089212900448141338
+>>>>>>> Stashed changes
       type: {class: VrsRenderPipelineRuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_TextureComputeShader: {fileID: 7200000, guid: cacb30de6c40c7444bbc78cb0a81fd2a, type: 3}
@@ -806,16 +1308,28 @@ MonoBehaviour:
           - {r: 0.8, g: 1, b: 0.8, a: 1}
           - {r: 0.2, g: 0.4, b: 0.2, a: 1}
           - {r: 0.125, g: 0.22, b: 0.36, a: 1}
+<<<<<<< Updated upstream
     - rid: 4076331172021666014
       type: {class: RenderingDebuggerRuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_version: 0
     - rid: 4076331172021666015
+=======
+    - rid: 4089212900448141339
+      type: {class: RenderingDebuggerRuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
+      data:
+        m_version: 0
+    - rid: 4089212900448141340
+>>>>>>> Stashed changes
       type: {class: RenderGraphUtilsResources, ns: UnityEngine.Rendering.RenderGraphModule.Util, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_Version: 0
         m_CoreCopyPS: {fileID: 4800000, guid: 12dc59547ea167a4ab435097dd0f9add, type: 3}
+<<<<<<< Updated upstream
     - rid: 4076331172021666016
+=======
+    - rid: 4089212900448141341
+>>>>>>> Stashed changes
       type: {class: ProbeVolumeBakingResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_Version: 1
@@ -828,25 +1342,41 @@ MonoBehaviour:
         skyOcclusionRT: {fileID: -5126288278712620388, guid: 5a2a534753fbdb44e96c3c78b5a6999d, type: 3}
         renderingLayerCS: {fileID: -6772857160820960102, guid: 94a070d33e408384bafc1dea4a565df9, type: 3}
         renderingLayerRT: {fileID: -5126288278712620388, guid: 94a070d33e408384bafc1dea4a565df9, type: 3}
+<<<<<<< Updated upstream
     - rid: 4076331172021666017
+=======
+    - rid: 4089212900448141342
+>>>>>>> Stashed changes
       type: {class: LightmapSamplingSettings, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_Version: 1
         m_UseBicubicLightmapSampling: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021666018
+=======
+    - rid: 4089212900448141343
+>>>>>>> Stashed changes
       type: {class: RenderGraphGlobalSettings, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_version: 0
         m_EnableCompilationCaching: 1
         m_EnableValidityChecks: 1
+<<<<<<< Updated upstream
     - rid: 4076331172021666019
+=======
+    - rid: 4089212900448141344
+>>>>>>> Stashed changes
       type: {class: IncludeAdditionalRPAssets, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_version: 0
         m_IncludeReferencedInScenes: 1
         m_IncludeAssetsByLabel: 1
         m_LabelToInclude: HDRP:IncludeInBuild
+<<<<<<< Updated upstream
     - rid: 4076331172021666020
+=======
+    - rid: 4089212900448141345
+>>>>>>> Stashed changes
       type: {class: ProbeVolumeDebugResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_Version: 1
@@ -856,32 +1386,52 @@ MonoBehaviour:
         probeVolumeOffsetDebugShader: {fileID: 4800000, guid: db8bd7436dc2c5f4c92655307d198381, type: 3}
         probeSamplingDebugMesh: {fileID: -3555484719484374845, guid: 20be25aac4e22ee49a7db76fb3df6de2, type: 3}
         numbersDisplayTex: {fileID: 2800000, guid: 73fe53b428c5b3440b7e87ee830b608a, type: 3}
+<<<<<<< Updated upstream
     - rid: 4076331172021666021
+=======
+    - rid: 4089212900448141346
+>>>>>>> Stashed changes
       type: {class: ShaderStrippingSetting, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_Version: 0
         m_ExportShaderVariants: 1
         m_ShaderVariantLogLevel: 0
         m_StripRuntimeDebugShaders: 1
+<<<<<<< Updated upstream
     - rid: 4076331172021666022
+=======
+    - rid: 4089212900448141347
+>>>>>>> Stashed changes
       type: {class: ProbeVolumeGlobalSettings, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_Version: 1
         m_ProbeVolumeDisableStreamingAssets: 0
+<<<<<<< Updated upstream
     - rid: 4076331172021666023
+=======
+    - rid: 4089212900448141348
+>>>>>>> Stashed changes
       type: {class: ProbeVolumeRuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_Version: 1
         probeVolumeBlendStatesCS: {fileID: 7200000, guid: a3f7b8c99de28a94684cb1daebeccf5d, type: 3}
         probeVolumeUploadDataCS: {fileID: 7200000, guid: 0951de5992461754fa73650732c4954c, type: 3}
         probeVolumeUploadDataL2CS: {fileID: 7200000, guid: 6196f34ed825db14b81fb3eb0ea8d931, type: 3}
+<<<<<<< Updated upstream
     - rid: 4076331172021666024
+=======
+    - rid: 4089212900448141349
+>>>>>>> Stashed changes
       type: {class: STP/RuntimeResources, ns: UnityEngine.Rendering, asm: Unity.RenderPipelines.Core.Runtime}
       data:
         m_setupCS: {fileID: 7200000, guid: 33be2e9a5506b2843bdb2bdff9cad5e1, type: 3}
         m_preTaaCS: {fileID: 7200000, guid: a679dba8ec4d9ce45884a270b0e22dda, type: 3}
         m_taaCS: {fileID: 7200000, guid: 3923900e2b41b5e47bc25bfdcbcdc9e6, type: 3}
+<<<<<<< Updated upstream
     - rid: 4076331172021666025
+=======
+    - rid: 4089212900448141350
+>>>>>>> Stashed changes
       type: {class: WorldRenderPipelineResources, ns: UnityEngine.PathTracing.Core, asm: Unity.PathTracing.Runtime}
       data:
         _version: 3
