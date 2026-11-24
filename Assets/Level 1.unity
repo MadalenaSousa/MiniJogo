@@ -931,7 +931,7 @@ MonoBehaviour:
   m_LayerMask:
     serializedVersion: 2
     m_Bits: 4294967295
-  m_UseGeometry: 0
+  m_UseGeometry: 1
   m_DefaultArea: 0
   m_GenerateLinks: 0
   m_IgnoreNavMeshAgent: 1
@@ -1447,7 +1447,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!65 &907861750
 BoxCollider:
   m_ObjectHideFlags: 0
@@ -1973,6 +1973,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 2550463727306718371, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1129665333}
+    - targetCorrespondingSourceObject: {fileID: 6572683484597976625, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1129665335}
   m_SourcePrefab: {fileID: 100100000, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
 --- !u!1 &1129665332 stripped
 GameObject:
@@ -2001,6 +2004,33 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -629719859055844128, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
+--- !u!1 &1129665334 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 6572683484597976625, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
+  m_PrefabInstance: {fileID: 1129665331}
+  m_PrefabAsset: {fileID: 0}
+--- !u!64 &1129665335
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1129665334}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: -6564086670116265437, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
 --- !u!1 &1138548083
 GameObject:
   m_ObjectHideFlags: 0
@@ -2021,7 +2051,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 1
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!23 &1138548085
 MeshRenderer:
   m_ObjectHideFlags: 0
