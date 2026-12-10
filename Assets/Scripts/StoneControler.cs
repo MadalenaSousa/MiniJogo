@@ -1,5 +1,6 @@
 using System;
 using UnityEngine;
+using Unity.AI.Navigation;
 
 public class ColorTriggeredMover : MonoBehaviour
 {
@@ -9,8 +10,8 @@ public class ColorTriggeredMover : MonoBehaviour
     [Header("Movimentação")]
     public Transform targetPosition; // Ponto final para onde se deve mover
     public float moveSpeed = 3f;
-
     private bool shouldMove = false;
+    [SerializeField] private NavMeshSurface navMeshSurface;
 
     private void OnEnable()
     {
@@ -49,6 +50,11 @@ public class ColorTriggeredMover : MonoBehaviour
             {
                 transform.position = targetPosition.position;
                 shouldMove = false;
+
+                if (navMeshSurface != null)
+                {
+                    navMeshSurface.BuildNavMesh();
+                }
             }
         }
     }
