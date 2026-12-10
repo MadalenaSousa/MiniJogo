@@ -1918,6 +1918,10 @@ PrefabInstance:
       propertyPath: m_LocalPosition.y
       value: 13.126738
       objectReference: {fileID: 0}
+    - target: {fileID: 6572683484597976625, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
+      propertyPath: m_Layer
+      value: 4
+      objectReference: {fileID: 0}
     - target: {fileID: 7463782207073727595, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
       propertyPath: m_LocalPosition.x
       value: 42.68898
@@ -1976,6 +1980,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 6572683484597976625, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
       insertIndex: -1
       addedObject: {fileID: 1129665335}
+    - targetCorrespondingSourceObject: {fileID: 6572683484597976625, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1129665339}
   m_SourcePrefab: {fileID: 100100000, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
 --- !u!1 &1129665332 stripped
 GameObject:
@@ -2031,6 +2038,26 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: -6564086670116265437, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
+--- !u!114 &1129665339
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1129665334}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 1e3fdca004f2d45fe8abbed571a8abd5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.AI.Navigation::Unity.AI.Navigation.NavMeshModifier
+  m_SerializedVersion: 0
+  m_OverrideArea: 1
+  m_Area: 1
+  m_OverrideGenerateLinks: 1
+  m_GenerateLinks: 0
+  m_IgnoreFromBuild: 0
+  m_ApplyToChildren: 1
+  m_AffectedAgents: ffffffff
 --- !u!1 &1138548083
 GameObject:
   m_ObjectHideFlags: 0
@@ -3277,7 +3304,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 6903002846050808683, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -18.65
+      value: -20.65
       objectReference: {fileID: 0}
     - target: {fileID: 6903002846050808683, guid: b47ceb648875e4345855805b956a2559, type: 3}
       propertyPath: m_LocalPosition.y

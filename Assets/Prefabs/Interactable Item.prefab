@@ -102,7 +102,6 @@ GameObject:
   - component: {fileID: 6903002846050808683}
   - component: {fileID: 2348630026948133729}
   - component: {fileID: 4106879447832909588}
-  - component: {fileID: 9385774333831557}
   m_Layer: 0
   m_Name: Interactable Item
   m_TagString: Untagged
@@ -164,11 +163,3 @@ MonoBehaviour:
   radius: 10
   item: {fileID: 11400000, guid: 87b41801a3b363a46b9d077106e3e0bc, type: 2}
   color: 0
---- !u!33 &9385774333831557
-MeshFilter:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4155595611025459267}
-  m_Mesh: {fileID: -2191619054911159353, guid: d4fd02a2e7f4b8244a8c2c6664cb4bb8, type: 3}
