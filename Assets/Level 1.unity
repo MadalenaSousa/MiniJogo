@@ -3890,7 +3890,7 @@ MonoBehaviour:
   triggerFlowerColor: 0
   targetPosition: {fileID: 68444028}
   moveSpeed: 3
-  navMeshSurface: {fileID: 0}
+  navMeshSurface: {fileID: 682395532}
 --- !u!1001 &1953982430
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -4456,39 +4456,39 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -13.873367
+      value: -13.845999
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalPosition.y
-      value: 4.0480595
+      value: 3.2985644
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalPosition.z
-      value: 44.21013
+      value: 44.213005
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalRotation.w
-      value: 0.6666852
+      value: 0.6690181
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.057155076
+      value: 0.012277991
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalRotation.y
-      value: -0.7404288
+      value: -0.7430196
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0.06347713
+      value: 0.013636085
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
-      value: 9.8
+      value: 2.103
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.y
-      value: 84
+      value: -96
       objectReference: {fileID: 0}
     - target: {fileID: 7010301780581200001, guid: b9b4650ed7a34f34896949f4f7d4e2a6, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
@@ -6707,7 +6707,7 @@ MonoBehaviour:
   triggerFlowerColor: 2
   targetPosition: {fileID: 830156393}
   moveSpeed: 3
-  navMeshSurface: {fileID: 0}
+  navMeshSurface: {fileID: 682395532}
 --- !u!33 &5425186457648421428
 MeshFilter:
   m_ObjectHideFlags: 0
@@ -7081,7 +7081,7 @@ MonoBehaviour:
   triggerFlowerColor: 3
   targetPosition: {fileID: 1496660392}
   moveSpeed: 3
-  navMeshSurface: {fileID: 0}
+  navMeshSurface: {fileID: 682395532}
 --- !u!1 &6262951979441202299
 GameObject:
   m_ObjectHideFlags: 0
@@ -7719,7 +7719,7 @@ MonoBehaviour:
   triggerFlowerColor: 1
   targetPosition: {fileID: 1411802314}
   moveSpeed: 3
-  navMeshSurface: {fileID: 0}
+  navMeshSurface: {fileID: 682395532}
 --- !u!4 &7722642308824707136
 Transform:
   m_ObjectHideFlags: 0
